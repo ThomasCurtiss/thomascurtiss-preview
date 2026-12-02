@@ -23,6 +23,7 @@
 .q-hero .answer{font-size:1.15rem;max-width:42rem;margin:.4rem 0 .8rem}
 .q-hero .answer strong{color:var(--gold)}
 .q-hero .byline{font-size:.85rem;color:#c9c3b8;margin:0}
+.seo-hero .byline{font-size:.85rem;color:#c9c3b8;margin:.55rem 0 0;max-width:40rem}
 .gold-rule.left{margin-left:0;transform-origin:left}
 
 /* facts */

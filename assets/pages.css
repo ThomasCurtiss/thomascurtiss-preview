@@ -45,3 +45,8 @@ body.inner{background:var(--cream)}
 .consent-block .consent-terms{margin:0;font-size:.8rem;color:#d9d2c5;line-height:1.4}
 .consent-block .consent-terms a{color:#fff;text-decoration:underline}
 .lead-form .consent-block{grid-column:1/-1}
+
+.page-hero .byline{font-size:.85rem;color:#c9c3b8;margin:-.85rem 0 1.35rem;max-width:44rem}
+.src-sec ol.sources{margin:0;padding-left:1.25rem}
+.src-sec ol.sources li{margin:0 0 .6rem;line-height:1.45}
+.src-sec .acc{color:#6a645c;font-size:.88em}
