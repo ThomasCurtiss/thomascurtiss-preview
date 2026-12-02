@@ -80,7 +80,7 @@ section.band{padding:88px 0}
 .tcard .body{padding:18px 18px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
 .tcard h3{font-family:var(--serif);font-size:1.55rem;margin:0;color:var(--navy);line-height:1.15}
 .tcard .role{font-size:.86rem;font-weight:600;color:var(--blue);letter-spacing:.02em}
-.tcard .dre{font-size:.78rem;color:var(--muted)}
+.tcard .dre{font-size:.88rem;color:var(--muted)}
 .tcard .bio{margin:0;font-size:.95rem;color:var(--ink)}
 .socials{display:flex;gap:10px;margin-top:auto;padding-top:10px}
 .socials a{width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;display:inline-flex;align-items:center;justify-content:center}
@@ -275,3 +275,10 @@ form.demo input,form.demo textarea{width:100%;padding:.7rem .8rem;border:0;borde
 .lead-form [hidden],.lead-card [hidden]{display:none!important}
 .lead-card .demo-note a{color:#fff;text-decoration:underline}
 .lead-form .fld:has(#lf-timeline){grid-column:1/-1}
+
+
+.consent-block{grid-column:1/-1;display:grid;gap:.45rem}
+.consent-block .consent-terms{margin:0;font-size:.8rem;color:#d9d2c5;line-height:1.4}
+.consent-block .consent-terms a{color:#fff;text-decoration:underline}
+.lead-form .consent-block{grid-column:1/-1}
+.site-footer .legal a{color:var(--gold);text-decoration:underline}

@@ -247,7 +247,7 @@
         </div>
         <div class="lead-card" id="lead">
           <h3>Tell us a little about your plan</h3>
-          <p class="lead-sub">A few quick questions. Thomas Curtiss and the team will follow up by phone, text, or email.</p>
+          <p class="lead-sub">A few quick questions. When this form is live, it notifies Thomas Curtiss, and Pipeline follows up.</p>
           <p class="demo-note"><strong>Demo form.</strong> Nothing is submitted or sent from this preview. Prefer to talk now? <a href="tel:+15593099859">Call (559) 309-9859</a>.</p>
           <form class="lead-form" action="../thank-you/" method="get" novalidate data-handler="demo">
             <div class="fld"><label for="lf-name">Name</label><input id="lf-name" name="name" type="text" autocomplete="name" required></div>
@@ -259,13 +259,17 @@
             <div class="fld"><label for="lf-timeline">Timeline</label>
               <select id="lf-timeline" name="timeline" required><option value="">Choose one</option><option value="now">As soon as possible</option><option value="1-3">In 1 to 3 months</option><option value="3-6">In 3 to 6 months</option><option value="6plus">In 6 months or more</option><option value="exploring">Just exploring</option></select></div>
             <div class="fld hp" aria-hidden="true"><label for="lf-botcheck">Leave this empty</label><input id="lf-botcheck" name="botcheck" type="text" tabindex="-1" autocomplete="off"></div>
-            <label class="consent"><input type="checkbox" name="sms_ok" value="yes"> [Sample, pending compliance review] I agree the team may call or text me about my request. Message and data rates may apply. Reply STOP to opt out.</label>
+            <div class="consent-block">
+              <label class="consent"><input type="checkbox" name="sms_ok" value="yes"> <span><strong>[Sample, pending TC and broker review]</strong> I agree that Thomas Curtiss Real Estate Team may call or text me at the number I provided about my request.</span></label>
+              <p class="consent-terms">Message frequency may vary. Message and data rates may apply. Reply STOP to opt out and HELP for help. Consent is not required to submit this form or to receive services. <a href="../privacy/">Privacy Policy</a> [Draft for review].</p>
+            </div>
             <p class="form-error" role="alert" hidden></p>
             <button class="btn btn-gold" type="submit">Send my details (demo)</button>
           </form>
           <div class="form-ok" role="status" hidden>
             <h3>Thank you<span class="who"></span>.</h3>
-            <p>This is the thank-you state. In the live version your details would go to the team, and [Sample] someone would reach out by phone or text.</p>
+            <p>This is a demo form, so nothing was sent from this preview.</p>
+            <p>When the form is live, it will notify Thomas Curtiss, and Pipeline will follow up about your request. We will call or email you. We will text you only if you asked us to. This page does not promise a response time.</p>
             <p>Want to talk right away? <a href="tel:+15593099859">Call (559) 309-9859</a> or <a href="sms:+15593099859">send a text</a>.</p>
           </div>
         </div>
@@ -285,9 +289,10 @@
           <a href="../hanford/">Hanford</a> &middot; <a href="../lemoore/">Lemoore</a> &middot; <a href="../armona/">Armona</a> &middot; <a href="../nas-lemoore/">NAS Lemoore</a> &middot; <a href="../questions/">Questions</a>
         </div>
       </div>
-      <p class="legal">Thomas Curtiss, DRE 01928941. Thomas Curtiss Real Estate Team (TCRET) is affiliated with Rafeh Corp dba Keller Williams Valley Premier, DRE 01378477, 106 E 7th St, Hanford, CA 93230. Each Keller Williams office is independently owned and operated.</p>
-      <p class="legal">Equal Housing Opportunity. This page describes places and public resources. It does not suggest who should or should not live anywhere, and we serve every buyer and seller fairly. For school, safety and neighborhood data, use the official sources linked on this page.</p>
-      <p class="legal">Copyright 2026 Thomas Curtiss Real Estate Team. This page is a preview staged for review and is not the live GoDaddy site.</p>
+      <p class="legal">Thomas Curtiss Real Estate Team (TCRET) | Thomas Curtiss, DRE 01928941 | Rafeh Corp dba Keller Williams Valley Premier, DRE 01378477 | 106 E 7th St, Hanford, CA 93230 | (559) 309-9859</p>
+      <p class="legal">Each Keller Williams office is independently owned and operated. Equal Housing Opportunity.</p>
+      <p class="legal">This page describes places and public resources. It does not suggest who should or should not live anywhere, and we serve every buyer and seller fairly. For school, safety and neighborhood data, use the official sources linked on this page.</p>
+      <p class="legal"><a href="../privacy/">Privacy Policy</a> [Draft for review]. Copyright 2026 Thomas Curtiss Real Estate Team. This page is a preview and is not the live GoDaddy site.</p>
     </div>
   </footer>
 <nav class="mbar" aria-label="Call or text the team">

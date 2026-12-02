@@ -35,3 +35,13 @@ body.inner{background:var(--cream)}
 .pillar-contact{scroll-margin-top:80px}
 .thanks{padding:96px 0 80px}
 @media (max-width:900px){.plinks.cols,.people{grid-template-columns:1fr}.page-hero{padding:56px 0 44px}}
+
+/* Privacy policy (draft) */
+.privacy-copy p.updated{color:var(--muted);font-size:.9rem;margin:0 0 1.4rem}
+.privacy-copy h2{font-family:var(--serif);color:var(--navy);font-size:1.6rem;margin:1.6rem 0 .4rem}
+.privacy-copy p,.privacy-copy li{line-height:1.55}
+.privacy-copy ul{margin:.3rem 0 1rem;padding-left:1.2rem}
+.consent-block{grid-column:1/-1;display:grid;gap:.45rem}
+.consent-block .consent-terms{margin:0;font-size:.8rem;color:#d9d2c5;line-height:1.4}
+.consent-block .consent-terms a{color:#fff;text-decoration:underline}
+.lead-form .consent-block{grid-column:1/-1}
