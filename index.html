@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow"><!-- PREVIEW ONLY: remove at go-live, see GO-LIVE-RUNBOOK.md -->
   <title>Thomas Curtiss Real Estate Team</title>
   <meta name="description" content="Thomas Curtiss Real Estate Team in Hanford and Lemoore. Guided by Faith, Family, and Future. A motion-graphic preview of the team site.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -48,8 +49,9 @@
         </h1>
         <p class="lead">Your trusted real estate partners for buyers, sellers, and investors in Hanford, Lemoore, and the Central Valley.</p>
         <div class="cta-row">
-          <a class="btn btn-gold" href="#team">Meet the team</a>
-          <a class="btn btn-line" href="#contact">Start a conversation</a>
+          <a class="btn btn-gold" href="#contact" data-intent="selling">Get my home value</a>
+          <a class="btn btn-line" href="https://thomascurtiss.kw.com/" target="_blank" rel="noopener noreferrer">Search homes</a>
+          <a class="btn btn-line" href="#contact">Talk to TC</a>
         </div>
       </div>
       <div class="scroll-cue" aria-hidden="true">
@@ -59,6 +61,16 @@
           <path d="M14 9h26M33 9v5.5M38 9v4" stroke="#C4A574" stroke-width="1.6" stroke-linecap="round"/>
         </svg>
         <span>Scroll</span><i></i>
+      </div>
+    </section>
+    <section class="trust-strip" aria-label="Why people choose the team">
+      <div class="wrap">
+        <ul>
+          <li><strong>1,000+</strong><span>transactions closed and overseen by Thomas Curtiss, MBA</span></li>
+          <li><strong>KW Valley Premier</strong><span>Keller Williams, Hanford office</span></li>
+          <li><strong>Hanford and Lemoore</strong><span>106 East 7th Street, Hanford, CA 93230</span></li>
+          <li><strong>DRE 01928941</strong><span>California licensed salesperson</span></li>
+        </ul>
       </div>
     </section>
     <div class="palette-sweep" aria-hidden="true"><span class="sw gold"></span><span class="sw blue"></span><span class="sw red"></span></div>
@@ -96,15 +108,31 @@
           <article class="card">
             <h3>Buyers</h3>
             <p>From first homes and VA loans to a next move across the Grapevine, we help you buy with a clear plan and a steady advocate.</p>
+            <a class="more" href="buying-in-kings-county/">Buying in Kings County</a>
           </article>
           <article class="card">
             <h3>Sellers</h3>
             <p>Pricing, preparation, and negotiation that protect your equity, including probate, divorce, and other life-transition sales.</p>
+            <a class="more" href="selling-in-kings-county/">Selling in Kings County</a>
           </article>
           <article class="card">
             <h3>Investors</h3>
             <p>Local market knowledge for people who want to build wealth in the Central Valley, with a team that stays close after closing.</p>
           </article>
+          </div>
+          <p class="guides-row">Stationed or moving to NAS Lemoore? Read our <a href="military-va-nas-lemoore/">Military and VA buyer guide</a>.</p>
+      </div>
+    </section>
+
+    <section class="path-band" id="start">
+      <div class="wrap">
+        <p class="eyebrow" style="color:#8a6d3b">Where would you like to start?</p>
+        <h2>Three easy first steps</h2>
+        <p class="intro">Pick the one that fits where you are today.</p>
+        <div class="path-grid">
+          <a class="path-tile" href="#contact" data-intent="selling"><h3>Get my home value</h3><p>Curious what your home could sell for? Tell us a little and the team will follow up.</p><span class="go">Start my home value</span></a>
+          <a class="path-tile" href="https://thomascurtiss.kw.com/" target="_blank" rel="noopener noreferrer"><h3>Search homes</h3><p>Browse listings on our Keller Williams team site, then tell us which ones you want to see.</p><span class="go">Search homes</span></a>
+          <a class="path-tile" href="#contact"><h3>Talk to TC</h3><p>Prefer a conversation? Call, text, or send the team a note.</p><span class="go">Talk to TC</span></a>
         </div>
       </div>
     </section>
@@ -305,11 +333,11 @@
         <div>
           <p class="eyebrow">Connect with us</p>
           <h2>Visit us in Hanford</h2>
-          <p>We would love to talk about your next move. Come see the team during normal business hours, or send a note below.</p>
+          <p>We would love to talk about your next move. Call or text the team, come see us during normal business hours, or send your details below.</p>
           <p><strong>Thomas Curtiss Real Estate Team</strong><br>
           106 East 7th Street<br>
           Hanford, CA 93230<br>
-          <a href="tel:5593099859">(559) 309-9859</a><br>
+          <a href="tel:+15593099859">(559) 309-9859</a> &middot; <a href="sms:+15593099859">text</a><br>
           <a href="mailto:Thomas.tcret@gmail.com">Thomas.tcret@gmail.com</a></p>
           <div class="hours">
             <p><strong>Hours</strong></p>
@@ -318,23 +346,61 @@
           </div>
         </div>
         <div>
-          <p class="demo-note">This is a demo form for the preview. Nothing is submitted, and no message is sent. The live contact form remains on thomascurtiss.com/connect-with-us.</p>
-          <div class="form-ok" role="status">Thank you. In a live version, this would go to the team. On this preview, your note was not sent.</div>
-          <form class="demo" action="#" method="post">
-            <div>
-              <label for="name">Name</label>
-              <input id="name" name="name" type="text" autocomplete="name" required>
+          <div class="lead-card" id="lead">
+          <h3>Tell us a little about your plan</h3>
+          <p class="lead-sub">A few quick questions. Thomas Curtiss and the team will follow up by phone, text, or email.</p>
+          <p class="demo-note"><strong>Demo form.</strong> Nothing is submitted or sent from this preview. Prefer to talk now? <a href="tel:+15593099859">Call (559) 309-9859</a>.</p>
+          <form class="lead-form" action="thank-you/" method="get" novalidate data-handler="demo">
+            <div class="fld">
+              <label for="lf-name">Name</label>
+              <input id="lf-name" name="name" type="text" autocomplete="name" required>
             </div>
-            <div>
-              <label for="email">Email</label>
-              <input id="email" name="email" type="email" autocomplete="email" required>
+            <div class="fld">
+              <label for="lf-phone">Phone</label>
+              <input id="lf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
             </div>
-            <div>
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" required></textarea>
+            <div class="fld">
+              <label for="lf-email">Email</label>
+              <input id="lf-email" name="email" type="email" autocomplete="email" required>
             </div>
-            <button class="btn btn-gold" type="submit">Send (demo)</button>
+            <div class="fld">
+              <label for="lf-intent">I am</label>
+              <select id="lf-intent" name="intent" required>
+                <option value="">Choose one</option>
+                <option value="buying">Buying</option>
+                <option value="selling">Selling</option>
+                <option value="both">Buying and selling</option>
+              </select>
+            </div>
+            <div class="fld fld-addr" hidden>
+              <label for="lf-addr">Home address (optional, for a home value)</label>
+              <input id="lf-addr" name="address" type="text" autocomplete="street-address">
+            </div>
+            <div class="fld">
+              <label for="lf-timeline">Timeline</label>
+              <select id="lf-timeline" name="timeline" required>
+                <option value="">Choose one</option>
+                <option value="now">As soon as possible</option>
+                <option value="1-3">In 1 to 3 months</option>
+                <option value="3-6">In 3 to 6 months</option>
+                <option value="6plus">In 6 months or more</option>
+                <option value="exploring">Just exploring</option>
+              </select>
+            </div>
+            <div class="fld hp" aria-hidden="true">
+              <label for="lf-botcheck">Leave this empty</label>
+              <input id="lf-botcheck" name="botcheck" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <label class="consent"><input type="checkbox" name="sms_ok" value="yes"> [Sample, pending compliance review] I agree the team may call or text me about my request. Message and data rates may apply. Reply STOP to opt out.</label>
+            <p class="form-error" role="alert" hidden></p>
+            <button class="btn btn-gold" type="submit">Send my details (demo)</button>
           </form>
+          <div class="form-ok" role="status" hidden>
+            <h3>Thank you<span class="who"></span>.</h3>
+            <p>This is the thank-you state. In the live version your details would go to the team, and [Sample] someone would reach out by phone or text.</p>
+            <p>Want to talk right away? <a href="tel:+15593099859">Call (559) 309-9859</a> or <a href="sms:+15593099859">send a text</a>.</p>
+          </div>
+        </div>
         </div>
       </div>
     </section>
@@ -357,13 +423,20 @@
         </div>
       </div>
       <p class="legal">California DRE 01928941. Responsible broker: Rafeh Corp, DRE 01378477, doing business as Keller Williams Antelope Valley. Each Keller Williams office is independently owned and operated. This page is a motion-graphic preview and is not the live GoDaddy site.</p>
+      <p class="legal">Equal Housing Opportunity. We serve every buyer and seller fairly and without discrimination.</p>
       <p class="legal">Copyright 2026 Thomas Curtiss Real Estate Team. All rights reserved.</p>
     </div>
   </footer>
+
+<nav class="mbar" aria-label="Call or text the team">
+    <a class="mb-call" href="tel:+15593099859">Call (559) 309-9859</a>
+    <a class="mb-text" href="sms:+15593099859">Text us</a>
+  </nav>
 
   <script src="assets/vendor/gsap.min.js"></script>
   <script src="assets/vendor/ScrollTrigger.min.js"></script>
   <script src="assets/vendor/lenis.min.js"></script>
   <script src="assets/main.js"></script>
+  <script src="assets/lead.js"></script>
 </body>
 </html>
