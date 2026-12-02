@@ -119,3 +119,11 @@ ol.sources li:target{background:rgba(196,165,116,.25)}
 
 .q-hero .sun-glow{top:-40%;left:auto;right:-6%;width:62%;height:150%;background:radial-gradient(closest-side,rgba(255,214,130,.38),rgba(196,165,116,.12) 55%,transparent 100%);opacity:1}
 #lead,#cta{scroll-margin-top:92px}
+
+/* City pages add Armona to the primary nav; keep items on one row on desktop. */
+@media (min-width:721px){
+  .seo-page nav.primary{gap:16px}
+  .seo-page nav.primary a{font-size:.9rem}
+}
+
+.q-hero .cta-row{justify-content:flex-start;margin-top:1.2rem}
