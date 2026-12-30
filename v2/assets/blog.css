@@ -1,0 +1,16 @@
+/* Blog pages staged on the preview */
+.blog-hero{padding:64px 0 36px}
+.blog-hero .eyebrow a{color:inherit}
+.blog-hero h1{font-family:var(--serif);font-weight:600;line-height:1.1;margin:.2rem 0 .8rem;font-size:clamp(2rem,4.6vw,3.3rem)}
+.blog-hero .byline{font-size:.9rem;color:#c9c3b8;margin:.6rem 0 0;max-width:46rem}
+.blog-hero .byline a{color:inherit}
+.blog-figure{margin:2rem auto 0}
+.blog-figure img{display:block;width:100%;height:auto;border-radius:6px}
+.blog-body h2{margin-top:2rem}
+.blog-body h3{margin-top:1.4rem}
+.blog-body p,.blog-body li{line-height:1.65}
+.blog-body a{overflow-wrap:anywhere}
+.blog-index-list{list-style:none;margin:0;padding:0}
+.blog-index-list .blog-item{padding:1.2rem 0;border-bottom:1px solid rgba(0,0,0,.12)}
+.blog-index-list h2{margin:0 0 .3rem;font-size:1.6rem}
+.blog-index-list .byline-sm{font-size:.88rem;opacity:.8;margin:0 0 .4rem}

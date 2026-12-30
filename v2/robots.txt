@@ -1,0 +1,9 @@
+# STAGING PREVIEW ONLY: blocks crawlers while on GitHub Pages preview.
+# AT GO-LIVE on thomascurtiss.com: replace "Disallow: /" with "Allow: /" and uncomment Sitemap below.
+User-agent: *
+Disallow: /
+
+# Go-live configuration:
+# User-agent: *
+# Allow: /
+# Sitemap: https://thomascurtiss.com/sitemap.xml
