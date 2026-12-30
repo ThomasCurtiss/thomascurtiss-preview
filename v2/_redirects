@@ -1,0 +1,24 @@
+# Netlify / Cloudflare Pages 301 rules for thomascurtiss.com. Not used by GitHub Pages.
+/about-our-team  /team/  301
+/about-our-team/  /team/  301
+/events-1  /events/  301
+/events-1/  /events/  301
+/connect-with-us  /contact/  301
+/connect-with-us/  /contact/  301
+/bookings  /contact/  301
+/bookings/  /contact/  301
+/privacy-policy  /privacy/  301
+/privacy-policy/  /privacy/  301
+/ola/services/ready-to-buy-or-sell  /contact/  301
+/ola/services/ready-to-buy-or-sell/  /contact/  301
+/m/bookings  /contact/  301
+/m/bookings/  /contact/  301
+/sitemap.website.xml  /sitemap.xml  301
+/sitemap.blog.xml  /sitemap.xml  301
+/sitemap.ola.xml  /sitemap.xml  301
+/blog/f.atom  /blog/f.rss  301
+/blog/f.json  /blog/f.rss  301
+/m/login  /  301
+/m/reset  /  301
+/m/create  /  301
+/m/create-account  /  301

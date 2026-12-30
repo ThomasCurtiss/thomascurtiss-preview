@@ -7,11 +7,10 @@
 - Phone: (559) 309-9859
 - Website: https://thomascurtiss.com/
 - Licenses: Thomas Curtiss DRE 01928941 | Keller Williams Valley Premier DRE 01378477
-- Hours: Monday to Friday, 9:00 AM to 5:00 PM [Sample: confirm with TC]
 
 ## Core Pages
 - [Home](https://thomascurtiss.com/): Hanford and Lemoore real estate overview, real team videos, FAQs, and contact
-- [Meet the Team](https://thomascurtiss.com/team/): verified bios and DRE numbers for all 10 team members
+- [Meet the Team](https://thomascurtiss.com/team/): bios for the team members
 - [Hanford Real Estate](https://thomascurtiss.com/hanford/): buying and selling guide for Hanford, CA
 - [Lemoore Real Estate](https://thomascurtiss.com/lemoore/): buying and selling guide for Lemoore, CA
 - [NAS Lemoore Housing](https://thomascurtiss.com/nas-lemoore/): on-base vs. off-base housing guide near NAS Lemoore
@@ -21,10 +20,25 @@
 - [Selling in Kings County](https://thomascurtiss.com/selling-in-kings-county/): seller pricing, prep, and marketing plan
 - [Common Questions](https://thomascurtiss.com/questions/): local Q&A guides for Kings County buyers and sellers
 - [Blog](https://thomascurtiss.com/blog/): Central Valley real estate articles
+- [Contact](https://thomascurtiss.com/contact/): office address, phone, and contact form
+- [Community Events](https://thomascurtiss.com/events/): community events in Hanford and Lemoore
 
 ## Featured Articles
 - [Buying a Home Near NAS Lemoore: A Guide for Navy Families](https://thomascurtiss.com/blog/f/buying-a-home-near-nas-lemoore-a-guide-for-navy-families/)
 - [Buying a Home in Kings County in 2027: Year-End Checklist](https://thomascurtiss.com/blog/f/buy-a-home-kings-county-2027-checklist/)
+
+## Common Questions
+- [Is Hanford, CA a Good Place to Live?](https://thomascurtiss.com/questions/is-hanford-a-good-place-to-live/)
+- [Is Lemoore, CA a Good Place to Live?](https://thomascurtiss.com/questions/is-lemoore-a-good-place-to-live/)
+- [How Much Is My Lemoore Home Worth?](https://thomascurtiss.com/questions/how-much-is-my-lemoore-home-worth/)
+- [Buying Near NAS Lemoore With a VA Loan](https://thomascurtiss.com/questions/buying-near-nas-lemoore-with-a-va-loan/)
+- [Selling Your Home When You Get PCS Orders](https://thomascurtiss.com/questions/selling-your-home-when-you-get-pcs-orders/)
+- [Closing Costs in Kings County](https://thomascurtiss.com/questions/closing-costs-in-kings-county/)
+
+## More Articles
+- [Hidden Homeownership Costs in Kings & Tulare Counties](https://thomascurtiss.com/blog/f/hidden-homeownership-costs-in-kings-tulare-counties/)
+- [What Expenses Should You Expect When Buying Your First Home?](https://thomascurtiss.com/blog/f/what-expenses-should-you-expect-when-buying-your-first-home/)
+- [All articles](https://thomascurtiss.com/blog/)
 
 ## Profiles
 - [Instagram](https://www.instagram.com/thomascurtissrealestateteam/)
