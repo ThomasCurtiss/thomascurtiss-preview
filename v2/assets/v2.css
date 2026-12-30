@@ -1,9 +1,9 @@
-/* TCRET v2 — Luxury, Fun, Trustworthy Motion Preview */
-/* Built on TCRET palette: navy #1B2A3A, steel blue #2E6EAE/#4090D0, accent red #B00000, cream #F4EFE6, warm gold #C4A574 */
+/* TCRET v2 : Luxury, Fun, Trustworthy Motion Preview */
+/* Built on the TCRET brand kit: accent blue #4A97D2, navy #1B2A3A, cream #F4EFE6, fonts Cabin and Open Sans */
 
 :root {
-  --v2-gold-soft: rgba(196, 165, 116, .22);
-  --v2-gold-line: rgba(196, 165, 116, .42);
+  --v2-gold-soft: rgba(74, 151, 210, .22);
+  --v2-gold-line: rgba(74, 151, 210, .42);
   --v2-radius: 6px;
   --v2-shadow-lg: 0 24px 56px rgba(27, 42, 58, .18);
 }
@@ -215,7 +215,7 @@
   font-weight: 700;
   padding: .22rem .55rem;
   border-radius: 999px;
-  border: 1px solid rgba(196, 165, 116, .35);
+  border: 1px solid rgba(74, 151, 210, .35);
 }
 .vtag {
   position: absolute;
@@ -423,3 +423,18 @@ nav.primary a { font-size: .92rem; }
 @media (max-width: 860px) {
   .video-rail { grid-auto-columns: minmax(235px, 78vw); }
 }
+
+
+/* TCRET brand kit pass: header logo plate, hero contrast, city hero byline spacing */
+.logo img{height:56px;width:auto;background:#fff;padding:5px 9px;border-radius:6px}
+.hero-kicker{font-family:var(--serif);font-size:clamp(1rem,1.6vw,1.25rem);letter-spacing:.04em;color:#fff;margin:.2rem 0 .1rem;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.hero-scene::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(15,25,36,.62) 0%,rgba(15,25,36,.5) 45%,rgba(15,25,36,.72) 100%)}
+.hero-scene .copy{color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.75),0 6px 28px rgba(0,0,0,.55)}
+.hero-scene .copy .sub{color:#fff}
+.hero-scene .hero-meta{color:#fff}
+.hero-scene .hero-meta a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.hero-scene .eyebrow-rule{color:#D6E9F8}
+.seo-hero .byline{display:block;margin:.9rem auto 1.4rem;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.7)}
+.seo-hero .cta-row{margin-top:.4rem}
+.seo-hero::after{background:linear-gradient(180deg,rgba(15,25,36,.66) 0%,rgba(15,25,36,.52) 45%,rgba(15,25,36,.74) 100%)}
+.vsrc{display:block;margin-top:.35rem;font-size:.8rem;opacity:.8}

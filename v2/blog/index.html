@@ -6,11 +6,18 @@
   <meta name="robots" content="noindex, nofollow, max-image-preview:large"><!-- PREVIEW ONLY: remove noindex, nofollow at go-live; keep max-image-preview:large -->
   <title>Central Valley Real Estate Blog | Hanford &amp; Lemoore</title>
   <meta name="description" content="Local real estate tips for buyers and sellers in Hanford, Lemoore, Visalia, Tulare and across Kings and Tulare counties.">
-  <link rel="canonical" href="https://thomascurtiss.com/blog/"><!-- final-domain URL; preview host is noindex -->
+  <link rel="canonical" href="../blog/">
+    <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Thomas Curtiss Real Estate Team">
+  <meta property="og:title" content="Central Valley Real Estate Blog | Hanford &amp; Lemoore">
+  <meta property="og:description" content="Local real estate tips for buyers and sellers in Hanford, Lemoore, Visalia, Tulare and across Kings and Tulare counties.">
+  <meta property="og:url" content="https://thomascurtiss.com/blog/">
+  <meta property="og:image" content="https://thomascurtiss.com/assets/img/og-office-1200x630.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/style.css">
   <link rel="stylesheet" href="../assets/v2.css">
   <link rel="stylesheet" href="../assets/pages.css">
@@ -22,12 +29,31 @@
  "@graph": [
   {
    "@type": "RealEstateAgent",
+   "@id": "https://locations.kw.com/location/hanford-2550104#office",
+   "name": "Keller Williams Valley Premier",
+   "legalName": "Rafeh Corp",
+   "identifier": "California DRE 01378477",
+   "url": "https://locations.kw.com/location/hanford-2550104",
+   "telephone": "+1-559-773-9470",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "106 E 7th St",
+    "addressLocality": "Hanford",
+    "addressRegion": "CA",
+    "postalCode": "93230",
+    "addressCountry": "US"
+   }
+  },
+  {
+   "@type": "RealEstateAgent",
    "@id": "https://thomascurtiss.com/#agent",
    "name": "Thomas Curtiss Real Estate Team",
    "alternateName": "TCRET",
    "url": "https://thomascurtiss.com/",
    "telephone": "+1-559-309-9859",
-   "image": "https://thomascurtiss.github.io/thomascurtiss-preview/assets/img/tcret-logo.png",
+   "logo": "https://thomascurtiss.com/assets/img/tcret-logo.png",
+   "image": "https://thomascurtiss.com/assets/img/hero-poster.jpg",
+   "description": "Real estate team helping buyers, sellers, first-time buyers and military families in Hanford, Lemoore, NAS Lemoore and across Kings, Tulare and Fresno counties in California's Central Valley.",
    "address": {
     "@type": "PostalAddress",
     "streetAddress": "106 E 7th St",
@@ -36,37 +62,27 @@
     "postalCode": "93230",
     "addressCountry": "US"
    },
-   "identifier": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "California DRE license",
-     "value": "01928941",
-     "description": "Thomas Curtiss, salesperson"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "California DRE license",
-     "value": "01378477",
-     "description": "Rafeh Corp dba Keller Williams Valley Premier, broker"
-    }
-   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 36.32683,
+    "longitude": -119.6454496
+   },
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "California DRE (team lead Thomas Curtiss)",
+    "value": "01928941"
+   },
    "parentOrganization": {
-    "@type": "Organization",
-    "name": "Rafeh Corp dba Keller Williams Valley Premier",
-    "identifier": "California DRE 01378477"
+    "@id": "https://locations.kw.com/location/hanford-2550104#office"
    },
    "areaServed": [
     {
      "@type": "City",
-     "name": "Hanford"
+     "name": "Hanford, CA"
     },
     {
      "@type": "City",
-     "name": "Lemoore"
-    },
-    {
-     "@type": "Place",
-     "name": "Armona"
+     "name": "Lemoore, CA"
     },
     {
      "@type": "Place",
@@ -75,13 +91,22 @@
     {
      "@type": "AdministrativeArea",
      "name": "Kings County, CA"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Tulare County, CA"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Fresno County, CA"
     }
    ],
    "sameAs": [
-    "https://www.facebook.com/TCRealEstateTeam",
     "https://www.instagram.com/thomascurtissrealestateteam/",
+    "https://www.facebook.com/TCRealEstateTeam",
+    "https://www.linkedin.com/in/thomascurtiss",
     "https://www.youtube.com/@ThomasCurtiss",
-    "https://www.linkedin.com/company/thomas-curtiss-real-estate-team"
+    "https://www.zillow.com/profile/ThomasCurtiss%20MBA"
    ]
   },
   {
@@ -112,8 +137,8 @@
 <body class="inner blog-index">
     <header class="site-header">
     <div class="wrap bar">
-      <a class="logo" href="../index.html">
-        <img src="../assets/img/tcret-lockup-white.png" alt="Thomas Curtiss Real Estate Team" width="388" height="231">
+      <a class="logo" href="../">
+        <img src="../assets/img/tcret-logo-header.png" alt="Thomas Curtiss Real Estate Team" width="201" height="112">
         <span>Thomas Curtiss<br>Real Estate Team</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">Menu</button>
@@ -125,7 +150,7 @@
         <a href="../selling-in-kings-county/">Sell</a>
         <a href="../team/">Team</a>
         <a href="../blog/">Blog</a>
-        <a href="../index.html#contact" class="btn btn-gold">Contact</a>
+        <a href="../#contact" class="btn btn-gold">Contact</a>
       </nav>
     </div>
   </header>
@@ -150,8 +175,187 @@
           <p class="byline-sm">Nov 17, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
           <p>Navy families: compare on-base and off-base housing near NAS Lemoore, how BAH shapes your budget, VA loans, and where to look.</p>
         </li>
+        <li class="blog-item">
+          <h2><a href="f/hidden-homeownership-costs-in-kings-tulare-counties/">Hidden Homeownership Costs in Kings &amp; Tulare Counties</a></h2>
+          <p class="byline-sm">Oct 30, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Buying a home in Hanford, Lemoore, Visalia, or Tulare is an exciting milestone.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/how-to-set-the-right-price-for-your-home-from-day-one/">How to Set the Right Price for Your Home From Day One</a></h2>
+          <p class="byline-sm">Oct 26, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Thinking about selling your home in Hanford, Lemoore, Visalia, Tulare, or the surrounding Kings &amp; Tulare County communities?</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/what-will-mortgage-rates-do-in-2027/">What Will Mortgage Rates Do in 2027?</a></h2>
+          <p class="byline-sm">Oct 19, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you&#x27;ve been waiting for mortgage rates to drop before buying a home in Hanford, Lemoore, Visalia, Tulare, or anywhere in Kings &amp; Tulare Counties, you may...</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/selling-in-2027-why-planning-now-pays-off/">Selling in 2027? Why Planning Now Pays Off</a></h2>
+          <p class="byline-sm">Oct 9, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you&#x27;re thinking about selling your home in Hanford, Lemoore, Visalia, Tulare, or anywhere in Kings &amp; Tulare Counties in spring 2027, you might be...</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/buying-soon-rate-proof-your-home-budget/">Buying Soon? Rate-Proof Your Home Budget</a></h2>
+          <p class="byline-sm">Oct 2, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you&#x27;re planning to buy a home in Hanford, Lemoore, Visalia, Tulare, or elsewhere in Kings or Tulare County within the next year, there&#x27;s one number you...</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/will-waiting-to-buy-actually-save-you-money/">Will Waiting to Buy Actually Save You Money?</a></h2>
+          <p class="byline-sm">Sep 29, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Should you buy a home now or wait for prices or mortgage rates to improve?</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/is-this-the-best-week-to-buy-a-home-in-2026/">Is This the Best Week to Buy a Home in 2026?</a></h2>
+          <p class="byline-sm">Sep 21, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If buying a home in Hanford, Lemoore, Visalia, Tulare, or anywhere in the Central Valley is on your radar this year, you may want to circle September 27...</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/whats-happening-to-central-valley-home-prices/">What&#x27;s Happening to Central Valley Home Prices?</a></h2>
+          <p class="byline-sm">Sep 11, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Scroll through YouTube, TikTok, or social media long enough and you&#x27;re bound to see someone predicting the next housing crash.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/should-you-buy-a-home-thats-been-sitting-on-market/">Should You Buy a Home That&#x27;s Been Sitting On Market?</a></h2>
+          <p class="byline-sm">Sep 4, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>You find a home you love in Hanford, Lemoore, Visalia, or Tulare, check the listing history, and realize it has been sitting on the market for months.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/is-your-homeowners-insurance-still-enough/">Is Your Homeowners Insurance Still Enough?</a></h2>
+          <p class="byline-sm">Aug 28, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>When was the last time you actually reviewed your homeowners insurance policy?</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/do-homebuyers-have-more-negotiating-power-in-2026/">Do Homebuyers Have More Negotiating Power in 2026?</a></h2>
+          <p class="byline-sm">Aug 24, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you&#x27;re thinking about buying a home in Hanford, Lemoore, Visalia, Tulare, or the surrounding Kings and Tulare County communities, today&#x27;s housing market...</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/what-does-the-new-road-to-housing-act-mean-for-you/">What Does the New ROAD to Housing Act Mean for You?</a></h2>
+          <p class="byline-sm">Aug 14, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you&#x27;re thinking about buying a home in Hanford, Lemoore, Visalia, Tulare, or elsewhere in Kings and Tulare Counties, a major new federal housing law...</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/buying-or-building-a-pool-whats-the-better-choice/">Buying or Building a Pool: What&#x27;s the Better Choice?</a></h2>
+          <p class="byline-sm">Jul 27, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you&#x27;ve ever wondered whether installing a pool is a smart investment, you&#x27;re not alone.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/should-you-invest-in-real-estate-what-buyers-need-to-know/">Should You Invest in Real Estate? What Buyers Need to Know.</a></h2>
+          <p class="byline-sm">Jul 27, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you&#x27;ve been wondering whether buying a home is still one of the smartest financial decisions you can make, you&#x27;re not alone.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/what-expenses-should-you-expect-when-buying-your-first-home/">What Expenses Should You Expect When Buying Your First Home</a></h2>
+          <p class="byline-sm">Jul 20, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Buying your first home is exciting. You&#x27;ve probably already started researching mortgage rates, calculating monthly payments, and saving for your down...</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/what-should-you-know-before-buying-a-foreclosure/">What Should You Know Before Buying a Foreclosure?</a></h2>
+          <p class="byline-sm">Jul 13, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you&#x27;re looking for ways to stretch your home-buying budget in Hanford, Lemoore, Visalia, Tulare, or the surrounding Kings &amp; Tulare Counties, foreclosures...</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/could-waiting-to-buy-cost-you-more/">Could Waiting to Buy Cost You More?</a></h2>
+          <p class="byline-sm">Jul 6, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>For the first time since 2023, more Americans believe buying a home is a better financial decision than renting.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/what-seller-concessions-can-homebuyers-negotiate/">What Seller Concessions Can Buyers Negotiate</a></h2>
+          <p class="byline-sm">Jun 29, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you&#x27;re thinking about buying a home in Hanford, Lemoore, Visalia, Tulare or anywhere in Kings &amp; Tulare Counties, here&#x27;s some encouraging news:</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/how-long-should-your-home-sit-on-the-market-before-you-worry/">How Long Should Your Home Sit on the Market Before You Worry?</a></h2>
+          <p class="byline-sm">Jun 22, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you&#x27;re planning to sell your home in Hanford, Lemoore, Visalia, Tulare, or anywhere in Kings and Tulare Counties, there&#x27;s one statistic you need to...</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/should-you-buy-a-house-now-or-wait-until-2033/">Should You Buy a House Now or Wait Until 2033?</a></h2>
+          <p class="byline-sm">Jun 15, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>A lot of homebuyers in Hanford, Lemoore, Visalia, Tulare and throughout Kings &amp; Tulare Counties are asking the same question right now:</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/what-are-the-biggest-home-buying-red-flags/">What Are the Biggest Home Buying Red Flags</a></h2>
+          <p class="byline-sm">Jun 8, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Buying a home in Hanford, Lemoore, Visalia, Tulare, or anywhere in Kings &amp; Tulare Counties is exciting.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/what-are-5-ways-to-lower-your-insurance-bill/">What are 5 Ways to Lower Your Insurance Bill</a></h2>
+          <p class="byline-sm">Jun 1, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If your homeowners insurance bill increased this year, you&#x27;re definitely not alone.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/do-you-really-need-20%-down-to-buy-a-home/">Do You Really Need 20% Down to Buy a Home?</a></h2>
+          <p class="byline-sm">May 22, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>For years, many buyers have believed they need a 20% down payment to purchase a home, but today&#x27;s market tells a very different story.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/what-does-it-mean-to-be-“equity-rich”-in-today’s-market/">What Does It Mean to Be “Equity Rich” in Today’s Market?</a></h2>
+          <p class="byline-sm">May 18, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you own a home in Hanford, Lemoore, Visalia, Tulare, or anywhere in Kings &amp; Tulare County, there’s a good chance you’re sitting on more equity than you...</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/what-down-payment-assistance-programs-are-available/">What Down Payment Assistance Programs Are Available</a></h2>
+          <p class="byline-sm">May 11, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>A recent 2026 survey looked at how Americans are actually buying homes in today’s market, and the results may surprise you.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/what-home-repairs-to-watch-for-how-to-prepare-for-them/">What Home Repairs to Watch For &amp; How to Prepare for Them</a></h2>
+          <p class="byline-sm">Apr 24, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Homeownership comes with a lot of things people don’t warn you about. The mortgage? You planned for it.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/selling-your-home-this-spring-here’s-what-you-need-to-know/">Selling Your Home This Spring? Here’s What You Need to Know</a></h2>
+          <p class="byline-sm">Apr 20, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>We’ve officially entered the 2026 spring housing market, and across Hanford, Lemoore, Visalia, Tulare, and the surrounding Kings &amp; Tulare Counties, there’s a...</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/the-rise-of-the-single-woman-homebuyer/">The Rise of the Single Woman Homebuyer</a></h2>
+          <p class="byline-sm">Apr 13, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>For decades, the “typical homebuyer” looked the same. Today?</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/how-to-choose-the-right-agent-when-selling-your-home/">How to Choose the Right Agent When Selling Your Home</a></h2>
+          <p class="byline-sm">Apr 6, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>What questions should you ask to make sure you’re hiring the right real estate agent?</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/what-home-buyers-are-paying-more-for-in-2026/">What Home Buyers Are Paying More For in 2026</a></h2>
+          <p class="byline-sm">Mar 30, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Let’s talk about what buyers are actually paying a premium for in today’s market.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/when-is-the-best-time-to-sell-your-home/">When Is the Best Time to Sell Your Home?</a></h2>
+          <p class="byline-sm">Mar 23, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Want to know when to list your home for sale for the best results in Lemoore, CA and the surrounding Kings County area?</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/why-homeownership-can-be-the-most-powerful-wealth-building-tool/">Why Homeownership Can Be the Most Powerful Wealth-Building Tool</a></h2>
+          <p class="byline-sm">Mar 16, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Across decades of financial data, one pattern consistently shows up: Homeowners typically hold 30 to 50 times more wealth than renters.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/3-pricing-mistakes-home-sellers-make-every-spring/">3 Pricing Mistakes Home Sellers Make Every Spring</a></h2>
+          <p class="byline-sm">Mar 9, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Every year, right before the spring market kicks off, sellers across Hanford, Lemoore, and the surrounding Kings County communities say the same thing:</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/you-may-be-able-to-afford-more-than-you-could-a-year-ago/">You May Be Able to Afford More Than You Could a Year Ago</a></h2>
+          <p class="byline-sm">Mar 2, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>A year ago, a lot of homebuyers in Hanford and Lemoore ran the numbers, and didn’t like what they saw.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/is-housing-really-that-bad-right-now/">Is Housing Really That Bad Right Now?</a></h2>
+          <p class="byline-sm">Feb 25, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>Housing is expensive. Rates are higher than they were in early 2020. Home prices have risen. Rent hasn’t exactly been a bargain either.</p>
+        </li>
+        <li class="blog-item">
+          <h2><a href="f/selling-in-2026-what-buyers-really-want-it’s-not-what-you-think/">Selling in 2026? What Buyers Really Want, It’s not what you think</a></h2>
+          <p class="byline-sm">Feb 19, 2026 &middot; By Thomas Curtiss, DRE 01928941</p>
+          <p>If you’re thinking about selling your home in Hanford or Lemoore in 2026, you might assume that bigger rooms, formal living spaces, and neutral paint colors...</p>
+        </li>
       </ul>
-      <p class="note">These are the posts staged as static pages on this preview, with the full text in the page HTML. Other posts remain on the <a href="https://thomascurtiss.com/blog" target="_blank" rel="noopener noreferrer">live team blog</a> until they are migrated.</p>
     </div></section>
     <section class="band prose"><div class="wrap narrow">
       <h2>Local guides</h2>
@@ -179,9 +383,9 @@
           <a href="https://www.youtube.com/@ThomasCurtiss" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12.2s0-3.2-.4-4.6c-.2-1-1-1.7-2-1.9C18.8 5.3 12 5.3 12 5.3s-6.8 0-8.6.4c-1 .2-1.8 1-2 1.9C1 9 1 12.2 1 12.2s0 3.2.4 4.6c.2 1 1 1.7 2 1.9 1.8.4 8.6.4 8.6.4s6.8 0 8.6-.4c1-.2 1.8-1 2-1.9.4-1.4.4-4.6.4-4.6zM9.8 15.5V8.9l6.4 3.3z"/></svg></a>
         </div>
       </div>
-      <p class="legal">Thomas Curtiss DRE 01928941 | Keller Williams Valley Premier DRE 01378477 | Rafeh Corp dba Keller Williams Valley Premier | 106 E 7th St, Hanford, CA 93230 | (559) 309-9859</p>
+      <p class="legal">Keller Williams Valley Premier, DRE 01378477 | Thomas Curtiss, DRE 01928941 | 106 E 7th St, Hanford, CA 93230 | (559) 309-9859</p>
       <p class="legal">Each Keller Williams office is independently owned and operated. Equal Housing Opportunity.</p>
-      <p class="legal"><a href="../privacy/">Privacy Policy</a> [Draft for review]. <a href="../questions/">Common Questions</a> | <a href="../team/">Meet the Team</a> | <a href="../blog/">Blog</a>. Copyright 2026 Thomas Curtiss Real Estate Team. Staging preview only, not the live GoDaddy site.</p>
+      <p class="legal"><a href="../privacy/">Privacy Policy</a>. <a href="../questions/">Common Questions</a> | <a href="../team/">Meet the Team</a> | <a href="../blog/">Blog</a>. Copyright 2026 Thomas Curtiss Real Estate Team.</p>
     </div>
   </footer>
   <nav class="mbar" aria-label="Call or text the team">

@@ -101,7 +101,7 @@ details.faq[open] p{animation:faqin .35s ease}
 ol.sources{font-size:.92rem;padding-left:1.3rem}
 ol.sources li{margin:.35rem 0;max-width:46rem}
 ol.sources .acc{color:var(--muted);font-size:.8rem;margin-left:4px}
-ol.sources li:target{background:rgba(196,165,116,.25)}
+ol.sources li:target{background:rgba(74,151,210,.25)}
 
 /* responsive */
 @media (max-width:720px){
@@ -118,7 +118,7 @@ ol.sources li:target{background:rgba(196,165,116,.25)}
   .rel,.rel:hover{transition:none;transform:none}
 }
 
-.q-hero .sun-glow{top:-40%;left:auto;right:-6%;width:62%;height:150%;background:radial-gradient(closest-side,rgba(255,214,130,.38),rgba(196,165,116,.12) 55%,transparent 100%);opacity:1}
+.q-hero .sun-glow{top:-40%;left:auto;right:-6%;width:62%;height:150%;background:radial-gradient(closest-side,rgba(255,214,130,.38),rgba(74,151,210,.12) 55%,transparent 100%);opacity:1}
 #lead,#cta{scroll-margin-top:92px}
 
 /* City pages add Armona to the primary nav; keep items on one row on desktop. */
