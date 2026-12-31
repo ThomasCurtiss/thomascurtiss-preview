@@ -2,7 +2,7 @@
 .blog-hero{padding:64px 0 36px}
 .blog-hero .eyebrow a{color:inherit}
 .blog-hero h1{font-family:var(--serif);font-weight:600;line-height:1.1;margin:.2rem 0 .8rem;font-size:clamp(2rem,4.6vw,3.3rem)}
-.blog-hero .byline{font-size:.9rem;color:#c9c3b8;margin:.6rem 0 0;max-width:46rem}
+.blog-hero .byline{font-size:.9rem;color:#D6E9F8;margin:.6rem 0 0;max-width:46rem}
 .blog-hero .byline a{color:inherit}
 .blog-figure{margin:2rem auto 0}
 .blog-figure img{display:block;width:100%;height:auto;border-radius:6px}
