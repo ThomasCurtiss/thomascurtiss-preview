@@ -1,6 +1,6 @@
 /* Inner pages (pillar hubs, thank-you). Builds on style.css. */
 body.inner{background:var(--cream)}
-.page-hero{background:linear-gradient(180deg,rgba(27,42,58,.88),rgba(27,42,58,.94)),url(img/hero-poster.jpg) center/cover no-repeat;color:var(--cream);padding:84px 0 64px}
+.page-hero{background:linear-gradient(180deg,rgba(13,13,13,.88),rgba(13,13,13,.94)),url(img/hero-poster.jpg) center/cover no-repeat;color:var(--cream);padding:84px 0 64px}
 .page-hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.08;margin:0 0 .8rem;color:#fff}
 .page-hero .lede{max-width:44rem;font-size:1.15rem;margin:0 0 1.4rem}
 .page-hero .cta-row{justify-content:flex-start}
@@ -31,7 +31,7 @@ body.inner{background:var(--cream)}
 .checklist li{margin:.3rem 0}
 .small{font-size:.88rem;color:var(--muted);margin:0}
 .fair{font-size:.9rem;color:var(--muted);margin-top:1.2rem}
-.pillar-contact .fair{color:#d9d2c5}
+.pillar-contact .fair{color:#E4EEF8}
 .pillar-contact{scroll-margin-top:80px}
 .thanks{padding:96px 0 80px}
 @media (max-width:900px){.plinks.cols,.people{grid-template-columns:1fr}.page-hero{padding:56px 0 44px}}
@@ -42,11 +42,11 @@ body.inner{background:var(--cream)}
 .privacy-copy p,.privacy-copy li{line-height:1.55}
 .privacy-copy ul{margin:.3rem 0 1rem;padding-left:1.2rem}
 .consent-block{grid-column:1/-1;display:grid;gap:.45rem}
-.consent-block .consent-terms{margin:0;font-size:.8rem;color:#d9d2c5;line-height:1.4}
+.consent-block .consent-terms{margin:0;font-size:.8rem;color:#E4EEF8;line-height:1.4}
 .consent-block .consent-terms a{color:#fff;text-decoration:underline}
 .lead-form .consent-block{grid-column:1/-1}
 
-.page-hero .byline{font-size:.85rem;color:#c9c3b8;margin:-.85rem 0 1.35rem;max-width:44rem}
+.page-hero .byline{font-size:.85rem;color:#D6E9F8;margin:-.85rem 0 1.35rem;max-width:44rem}
 .src-sec ol.sources{margin:0;padding-left:1.25rem}
 .src-sec ol.sources li{margin:0 0 .6rem;line-height:1.45}
-.src-sec .acc{color:#6a645c;font-size:.88em}
+.src-sec .acc{color:#636261;font-size:.88em}

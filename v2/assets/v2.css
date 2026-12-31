@@ -1,11 +1,11 @@
-/* TCRET v2 : Luxury, Fun, Trustworthy Motion Preview */
-/* Built on the TCRET brand kit: accent blue #4A97D2, navy #1B2A3A, cream #F4EFE6, fonts Cabin and Open Sans */
+/* TCRET v2: Luxury, Fun, Trustworthy Motion Preview */
+/* Built on the TCRET brand kit: accent blue #4A97D2, black #0D0D0D grounds, off-white #F5F7FA and light blue #E4EEF8 fills, fonts Cabin and Open Sans */
 
 :root {
   --v2-gold-soft: rgba(74, 151, 210, .22);
   --v2-gold-line: rgba(74, 151, 210, .42);
   --v2-radius: 6px;
-  --v2-shadow-lg: 0 24px 56px rgba(27, 42, 58, .18);
+  --v2-shadow-lg: 0 24px 56px rgba(13,13,13, .18);
 }
 
 /* Luxury editorial polish */
@@ -37,13 +37,13 @@
   font-weight: 600;
   max-width: 18ch;
   margin: .35rem auto .85rem;
-  text-shadow: 0 8px 30px rgba(15, 25, 36, .55);
+  text-shadow: 0 8px 30px rgba(13,13,13, .55);
 }
 .hero-scene .copy .sub {
   max-width: 60ch;
   margin: 0 auto 1.35rem;
   font-size: clamp(1.02rem, 1.45vw, 1.2rem);
-  color: rgba(244, 239, 230, .95);
+  color: rgba(255,255,255, .95);
 }
 .hero-meta {
   display: flex;
@@ -52,7 +52,7 @@
   gap: .5rem 1.25rem;
   margin-top: 1.25rem;
   font-size: .86rem;
-  color: rgba(244, 239, 230, .86);
+  color: rgba(255,255,255, .86);
   letter-spacing: .02em;
 }
 .hero-meta span { display: inline-flex; align-items: center; gap: .4rem; }
@@ -75,7 +75,7 @@
 
 /* Real Team Video Theater (Click-to-Play Facades + Smooth Slider) */
 .video-band {
-  background: linear-gradient(180deg, var(--navy) 0%, #13202d 100%);
+  background: linear-gradient(180deg, var(--navy) 0%, #242424 100%);
   color: var(--cream);
   padding: clamp(3.5rem, 6.5vw, 5.5rem) 0;
   border-top: 1px solid var(--v2-gold-soft);
@@ -99,7 +99,7 @@
 .video-head p {
   max-width: 58ch;
   margin: .6rem 0 0;
-  color: rgba(244, 239, 230, .82);
+  color: rgba(255,255,255, .82);
 }
 .slider-controls {
   display: flex;
@@ -153,7 +153,7 @@
 .vfacade {
   position: relative;
   aspect-ratio: 9 / 14;
-  background: #0d1620;
+  background: #0D0D0D;
   overflow: hidden;
 }
 .vfacade img,
@@ -170,7 +170,7 @@
   height: 100%;
   border: 0;
   padding: 0;
-  background: linear-gradient(180deg, rgba(13, 22, 32, .12) 0%, rgba(13, 22, 32, .52) 100%);
+  background: linear-gradient(180deg, rgba(13,13,13, .12) 0%, rgba(13,13,13, .52) 100%);
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -179,13 +179,13 @@
   transition: background .25s;
 }
 .vplay:hover {
-  background: linear-gradient(180deg, rgba(13, 22, 32, .05) 0%, rgba(13, 22, 32, .35) 100%);
+  background: linear-gradient(180deg, rgba(13,13,13, .05) 0%, rgba(13,13,13, .35) 100%);
 }
 .vplay-ring {
   width: 64px;
   height: 64px;
   border-radius: 50%;
-  background: rgba(27, 42, 58, .82);
+  background: rgba(13,13,13, .82);
   border: 2px solid var(--gold);
   display: inline-flex;
   align-items: center;
@@ -209,7 +209,7 @@
   position: absolute;
   right: 10px;
   bottom: 10px;
-  background: rgba(13, 22, 32, .82);
+  background: rgba(13,13,13, .82);
   color: var(--cream);
   font-size: .78rem;
   font-weight: 700;
@@ -221,7 +221,7 @@
   position: absolute;
   left: 10px;
   top: 10px;
-  background: rgba(27, 42, 58, .85);
+  background: rgba(13,13,13, .85);
   color: var(--gold);
   font-size: .72rem;
   font-weight: 700;
@@ -247,7 +247,7 @@
 .vbody p {
   margin: 0;
   font-size: .92rem;
-  color: rgba(244, 239, 230, .78);
+  color: rgba(255,255,255, .78);
   line-height: 1.45;
 }
 .vbody .vlink-fallback {
@@ -271,7 +271,7 @@
 }
 .area-card {
   background: var(--white);
-  border: 1px solid rgba(27, 42, 58, .1);
+  border: 1px solid rgba(13,13,13, .1);
   border-top: 3px solid var(--gold);
   border-radius: var(--v2-radius);
   padding: 1.35rem 1.25rem;
@@ -279,7 +279,7 @@
   flex-direction: column;
   gap: .5rem;
   color: var(--ink);
-  box-shadow: 0 8px 24px rgba(27, 42, 58, .05);
+  box-shadow: 0 8px 24px rgba(13,13,13, .05);
   transition: transform .22s, box-shadow .22s, border-top-color .22s;
 }
 .area-card:hover {
@@ -318,8 +318,8 @@
   background: var(--white);
   border-radius: var(--v2-radius);
   overflow: hidden;
-  border: 1px solid rgba(27, 42, 58, .09);
-  box-shadow: 0 10px 26px rgba(27, 42, 58, .07);
+  border: 1px solid rgba(13,13,13, .09);
+  box-shadow: 0 10px 26px rgba(13,13,13, .07);
 }
 .tp-card .ph {
   aspect-ratio: 4 / 5;
@@ -354,7 +354,7 @@
 
 /* Dedicated Team Page Header */
 .page-hero {
-  background: linear-gradient(135deg, var(--navy) 0%, #23384e 100%);
+  background: linear-gradient(135deg, var(--navy) 0%, #2A2A2A 100%);
   color: var(--cream);
   padding: clamp(3rem, 6vw, 4.75rem) 0;
   border-bottom: 2px solid var(--gold);
@@ -369,7 +369,7 @@
 .page-hero .lead {
   max-width: 64ch;
   font-size: 1.12rem;
-  color: rgba(244, 239, 230, .9);
+  color: rgba(255,255,255, .9);
   margin: 0;
 }
 
@@ -377,7 +377,7 @@
 .faq-band {
   background: var(--white);
   padding: clamp(3.5rem, 6vw, 5rem) 0;
-  border-top: 1px solid rgba(27, 42, 58, .08);
+  border-top: 1px solid rgba(13,13,13, .08);
 }
 .faq-list {
   display: grid;
@@ -386,7 +386,7 @@
   max-width: 820px;
 }
 .faq-item {
-  border: 1px solid rgba(27, 42, 58, .12);
+  border: 1px solid rgba(13,13,13, .12);
   border-radius: var(--v2-radius);
   background: var(--cream);
   padding: 1rem 1.25rem;
@@ -428,7 +428,7 @@ nav.primary a { font-size: .92rem; }
 /* TCRET brand kit pass: header logo plate, hero contrast, city hero byline spacing */
 .logo img{height:56px;width:auto;background:#fff;padding:5px 9px;border-radius:6px}
 .hero-kicker{font-family:var(--serif);font-size:clamp(1rem,1.6vw,1.25rem);letter-spacing:.04em;color:#fff;margin:.2rem 0 .1rem;text-shadow:0 2px 14px rgba(0,0,0,.7)}
-.hero-scene::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(15,25,36,.62) 0%,rgba(15,25,36,.5) 45%,rgba(15,25,36,.72) 100%)}
+.hero-scene::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(13,13,13,.62) 0%,rgba(13,13,13,.5) 45%,rgba(13,13,13,.72) 100%)}
 .hero-scene .copy{color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.75),0 6px 28px rgba(0,0,0,.55)}
 .hero-scene .copy .sub{color:#fff}
 .hero-scene .hero-meta{color:#fff}
@@ -436,5 +436,9 @@ nav.primary a { font-size: .92rem; }
 .hero-scene .eyebrow-rule{color:#D6E9F8}
 .seo-hero .byline{display:block;margin:.9rem auto 1.4rem;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.7)}
 .seo-hero .cta-row{margin-top:.4rem}
-.seo-hero::after{background:linear-gradient(180deg,rgba(15,25,36,.66) 0%,rgba(15,25,36,.52) 45%,rgba(15,25,36,.74) 100%)}
+.seo-hero::after{background:linear-gradient(180deg,rgba(13,13,13,.66) 0%,rgba(13,13,13,.52) 45%,rgba(13,13,13,.74) 100%)}
 .vsrc{display:block;margin-top:.35rem;font-size:.8rem;opacity:.8}
+
+/* Header Contact button: dark text on TCRET blue */
+nav.primary a.btn-gold, .site-header a.btn-gold { color: #0D0D0D; background: #4A97D2; }
+nav.primary a.btn-gold:hover, .site-header a.btn-gold:hover { color: #0D0D0D; background: #6FB0E0; }
