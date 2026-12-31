@@ -3,7 +3,7 @@
 Staging only. Items marked [Sample] stay visible on the pages until TC confirms them.
 
 1. "1,000+ transactions closed and overseen" by Thomas Curtiss. CONFIRMED by TC on Dec 30, 2026; [Sample] removed.
-2. Kristen Reenders "sold more than 115 homes" on the Team page. Not yet confirmed.
+2. Kristen Reenders "sold more than 115 homes" on the Team page. CONFIRMED by TC on Dec 30, 2026.
 3. Office hours (no confirmation needed): hours are sourced from the TCRET Google Business Profile: Monday to Saturday, 8:00 AM to 4:30 PM; Sunday closed. Source: TCRET Google Business Profile, as verified in Sally's "Recheck Dec 30 PM" of Dec 30, 2026. These hours are used on the pages and in openingHoursSpecification.
 4. Home FAQ price range "$300,000 to $400,000". Marked [Sample] on the page and left out of the FAQ schema.
 5. Median sale price, median days on market, and active listings placeholders on Hanford, Lemoore, and Armona. Marked [Sample] and left out of FAQ schema.
