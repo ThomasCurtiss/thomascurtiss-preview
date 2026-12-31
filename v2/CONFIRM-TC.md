@@ -24,6 +24,6 @@ Staging only. Items marked [Sample] stay visible on the pages until TC confirms 
 17. questions/closing-costs-in-kings-county/: [Sample] hypothetical $400,000 sale price and unknown buyer closing-cost range.
 18. Team page: [Sample] Kristen's last sentence, "Kristen is known for going the extra mile for every client."
 19. Median price samples on questions/is-hanford-a-good-place-to-live/, questions/is-lemoore-a-good-place-to-live/, and questions/how-much-is-my-lemoore-home-worth/.
-20. "Helped more than 100 families" in the last year: 16 blog posts, each marked [Sample: confirm with TC].
+20. "Helped more than 100 families" claim: REMOVED from all 16 blog posts per TC on Dec 30, 2026; replaced with "helps families buy and sell real estate across Kings County".
 21. Personal details that the agents themselves need to okay: Laura Goldsmith "lives in Lemoore with her family" and Kristen Reenders is "a loving mother" on the Team page.
 22. November market caption source: the current caption uses the public label "Kings County, single-family sold, November 2026". The source files describe the underlying data as a Kings MLS pull and do not name KCBOR.
