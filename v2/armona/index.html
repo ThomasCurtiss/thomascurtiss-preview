@@ -283,9 +283,13 @@
         </div>
         <div class="lead-card" id="lead">
           <h3>Tell us a little about your plan</h3>
-          <p class="lead-sub">A few quick questions. When this form is live, it notifies Thomas Curtiss, and our team follows up.</p>
-          <p class="demo-note"><strong>Demo form.</strong> This form is not connected yet, so nothing is submitted or sent. Prefer to talk now? <a href="tel:+15593099859">Call (559) 309-9859</a>.</p>
-          <form class="lead-form" action="../thank-you/" method="get" novalidate data-handler="demo">
+          <p class="lead-sub">A few quick questions. This form sends your details to Thomas Curtiss, and our team follows up.</p>
+          <p>Prefer to talk now? <a href="tel:+15593099859">Call (559) 309-9859</a>.</p>
+          <form class="lead-form" action="https://api.web3forms.com/submit" method="POST" novalidate data-handler="live">
+            <input type="hidden" name="access_key" value="f052bf71-9582-4da9-af61-660d61504571">
+            <input type="hidden" name="redirect" value="https://thomascurtiss.github.io/thomascurtiss-preview/v2/thank-you/">
+            <input type="hidden" name="subject" value="New thomascurtiss.com lead: armona">
+            <input type="hidden" name="from_name" value="thomascurtiss.com">
             <div class="fld"><label for="lf-name">Name</label><input id="lf-name" name="name" type="text" autocomplete="name" required></div>
             <div class="fld"><label for="lf-phone">Phone</label><input id="lf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
             <div class="fld"><label for="lf-email">Email</label><input id="lf-email" name="email" type="email" autocomplete="email" required></div>
@@ -294,18 +298,18 @@
             <div class="fld fld-addr" hidden><label for="lf-addr">Home address (optional, for a home value)</label><input id="lf-addr" name="address" type="text" autocomplete="street-address"></div>
             <div class="fld"><label for="lf-timeline">Timeline</label>
               <select id="lf-timeline" name="timeline" required><option value="">Choose one</option><option value="now">As soon as possible</option><option value="1-3">In 1 to 3 months</option><option value="3-6">In 3 to 6 months</option><option value="6plus">In 6 months or more</option><option value="exploring">Just exploring</option></select></div>
-            <div class="fld hp" aria-hidden="true"><label for="lf-botcheck">Leave this empty</label><input id="lf-botcheck" name="botcheck" type="text" tabindex="-1" autocomplete="off"></div>
+            <div class="fld hp" aria-hidden="true"><label for="lf-botcheck">Leave this empty</label><input id="lf-botcheck" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off" hidden style="display:none"></div>
                         <div class="consent-block">
               <label class="consent"><input type="checkbox" name="sms_ok" value="yes"> <span><strong>[Sample, pending TC and broker review]</strong> I agree that Thomas Curtiss Real Estate Team may call or text me at the number I provided about my request.</span></label>
               <p class="consent-terms">Message frequency may vary. Message and data rates may apply. Reply STOP to opt out and HELP for help. Consent is not required to submit this form or to receive services. <a href="../privacy/">Privacy Policy</a>.</p>
             </div>
             <p class="form-error" role="alert" hidden></p>
-            <button class="btn btn-gold" type="submit">Send my details (demo)</button>
+            <button class="btn btn-gold" type="submit">Send my details</button>
           </form>
           <div class="form-ok" role="status" hidden>
             <h3>Thank you<span class="who"></span>.</h3>
-            <p>This is a demo form, so nothing was sent. Please call or text (559) 309-9859.</p>
-            <p>When the form is live, it will notify Thomas Curtiss, and our team will follow up about your request. We will call or email you. We will text you only if you asked us to. This page does not promise a response time.</p>
+            <p>Your details were sent through the contact form.</p>
+            <p>Our team will follow up about your request. We will call or email you. We will text you only if you asked us to. This page does not promise a response time.</p>
             <p>Want to talk right away? <a href="tel:+15593099859">Call (559) 309-9859</a> or <a href="sms:+15593099859">send a text</a>.</p>
           </div>
         </div>

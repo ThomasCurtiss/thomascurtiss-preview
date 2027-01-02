@@ -1,6 +1,5 @@
-/* Lead form and CTA helpers. No dependencies. Demo mode: nothing is sent anywhere.
-   To go live later, set data-handler="live" and point the form action at the approved free form handler
-   (see PUBLISH-PATH.md). The handler should redirect to /thank-you/ on success. */
+/* Lead form and CTA helpers. No dependencies. Live forms POST to Web3Forms.
+   Web3Forms redirects to /thank-you/ on success. */
 (function(){
   const forms = document.querySelectorAll('form.lead-form');
   forms.forEach(form => {
@@ -25,7 +24,8 @@
 
     form.addEventListener('submit', e => {
       const live = form.getAttribute('data-handler') === 'live';
-      if(form.botcheck && form.botcheck.value){ e.preventDefault(); return; }
+      const bot = form.elements.botcheck;
+      if(bot && (bot.type === 'checkbox' ? bot.checked : bot.value)){ e.preventDefault(); return; }
       const need = ['name','phone','email','intent','timeline'];
       const missing = need.filter(n => !form.elements[n] || !String(form.elements[n].value).trim());
       const emailOk = !form.elements.email.value || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.elements.email.value);

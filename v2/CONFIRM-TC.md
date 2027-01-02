@@ -13,7 +13,7 @@ Staging only. Items marked [Sample] stay visible on the pages until TC confirms 
 9. SMS consent wording on the lead forms. Marked [Sample, pending TC and broker review].
 10. Privacy policy text, including form handler, retention time, and California notice. Marked [Sample].
 11. KWVP-branded videos: Pumpkin Pie Day 2026 recap (v3_4), Kings County October market breakdown, Kings County November market update, and Under Contract and Just Sold. No TCRET-branded versions were found. The section is now titled "Team and Market Videos" instead of "Inside TCRET". TC should confirm these can stay on the TCRET site or supply TCRET versions.
-12. Lead forms are demo forms and do not send anything. A live form handler needs TC's approval before launch.
+12. Lead forms are live via Web3Forms to Thomas.tcret@gmail.com, approved by TC Dec 30. TC will send a test lead himself.
 13. Header logo: the official TCRET-LOGO-25.png has a gray wordmark that is hard to read on the navy header, so it sits on a small white plate. TC can approve this or supply a light-background treatment.
 14. Blog header images: the 36 migrated posts have no header image because no real photo was recorded for them. The checklist post image was generated and was removed; it needs a real photo. The Navy families post image had no recorded source and was removed; it needs a real photo or a recorded source.
 15. Home hero and handoff scenes now use real office photos from the December 2026 Wine and Chocolate event (raw/16-seating-circle-tree.jpg and raw/12-lounge-wide-serving-tables.jpg) instead of the generated clips. TC should confirm these photos are OK to use.
